@@ -1,0 +1,6 @@
+{
+  "name": "Wanted Pursuit 3D",
+  "description": "High-speed open-world 3D police chase game with drifting, destructible streets, hijacking, and escalating wanted stars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
